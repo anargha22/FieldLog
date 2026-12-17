@@ -1,3 +1,5 @@
+
+
 # Fieldnote — Offline Visit Log
 
 A mobile-first field visit logger for agents visiting local shops. Visits are written to a persistent SQLite database on the device before any synchronization is attempted.
@@ -84,7 +86,7 @@ Photo files are copied to the app's persistent document directory under `visit-p
 - A process restart can safely retry records because all unsynced data remains in SQLite. In-flight locks are process-local; the backend should enforce ID-based idempotency.
 - Automatic synchronization runs while the app is active. Background execution when the operating system suspends or terminates the app is not configured.
 - Today's list uses the device's local calendar day.
-- Screen recording: _link to be added_.
+- Screen recording: 'https://github.com/user-attachments/assets/47df7cad-3315-403b-bf5b-fec5aa15518b'.
 
 ## Next production improvement
 
